@@ -1,0 +1,6 @@
+{
+  "name": "AYUB AI THUMBNAIL STUDIO",
+  "description": "AI-powered YouTube thumbnail maker with 6 creator styles, personal photo compositing, 4 instant 16:9 variations, bold typography editing, and 1280x720 PNG exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
